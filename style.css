@@ -1,0 +1,21 @@
+
+body{
+    background-color: palevioletred;
+}
+.max{
+    display:flex ; 
+    padding: 10em 20em;
+     margin: 0px 0px;
+}
+
+#max{
+    padding: 0pc 2pc ;
+     margin: ; 
+     background-color: blanchedalmond;
+}
+
+.jay{
+    letter-spacing: 3px;
+     padding: 2px 0px;
+    margin: 20px 20px;
+}
